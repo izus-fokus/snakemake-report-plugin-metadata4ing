@@ -23,7 +23,7 @@
   owl:imports <http://qudt.org/vocab/sou> ;
   owl:versionIRI <http://qudt.org/vocab/unit> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
-  rdfs:label "QUDT Vocab Units of Measure Release 3.5.4" ;
+  rdfs:label "QUDT Vocab Units of Measure Release 3.5.5" ;
   vaem:hasGraphMetadata vaem:GMD_QUDT-UNITS-ALL .
 
 unit:2PiRAD
@@ -3145,7 +3145,7 @@ unit:BBL_US_DRY
     (US) equals approximately to 115.63 litre
   """ ;
   qudt:scalingOf unit:M3 ;
-  qudt:symbol "bbl{US dry}" ;
+  qudt:symbol "bbl{US Dry}" ;
   qudt:uneceCommonCode "BLD" ;
   qudt:unitForQuantityKind quantitykind:DryVolume ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q32751296> ;
@@ -4391,12 +4391,14 @@ unit:BTU_IT-PER-DEG_F
     qudt:hasUnit unit:BTU_IT ;
   ] ;
   qudt:hasQuantityKind quantitykind:HeatCapacity ;
+  qudt:hasQuantityKind quantitykind:ThermalCapacitance ;
   qudt:iec61360Code "0112/2///62720#UAB271" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAB271"^^xsd:anyURI ;
   qudt:symbol "Btu{IT}/°F" ;
   qudt:ucumCode "[Btu_IT].[degF]-1"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "N60" ;
   qudt:unitForQuantityKind quantitykind:HeatCapacity ;
+  qudt:unitForQuantityKind quantitykind:ThermalCapacitance ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "British Thermal Unit (international Definition) per Degree Fahrenheit"@en ;
   rdfs:label "British Thermal Unit (international Definition) per Degree Fahrenheit" .
@@ -4422,12 +4424,14 @@ unit:BTU_IT-PER-DEG_R
     qudt:hasUnit unit:BTU_IT ;
   ] ;
   qudt:hasQuantityKind quantitykind:HeatCapacity ;
+  qudt:hasQuantityKind quantitykind:ThermalCapacitance ;
   qudt:iec61360Code "0112/2///62720#UAB273" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAB273"^^xsd:anyURI ;
   qudt:symbol "Btu{IT}/°R" ;
   qudt:ucumCode "[Btu_IT].[degR]-1"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "N62" ;
   qudt:unitForQuantityKind quantitykind:HeatCapacity ;
+  qudt:unitForQuantityKind quantitykind:ThermalCapacitance ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "British Thermal Unit (international Definition) per Degree Rankine"@en ;
   rdfs:label "British Thermal Unit (international Definition) per Degree Rankine" .
@@ -4905,10 +4909,12 @@ unit:BTU_IT-PER-LB-DEG_F
     qudt:exponent 1 ;
     qudt:hasUnit unit:BTU_IT ;
   ] ;
+  qudt:hasQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:hasQuantityKind quantitykind:SpecificEntropy ;
   qudt:hasQuantityKind quantitykind:SpecificHeatCapacity ;
   qudt:symbol "Btu{IT}/(lbm·°F)" ;
   qudt:ucumCode "[Btu_IT].[lb_av]-1.[degF]-1"^^qudt:UCUMcs ;
+  qudt:unitForQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:unitForQuantityKind quantitykind:SpecificEntropy ;
   qudt:unitForQuantityKind quantitykind:SpecificHeatCapacity ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -4942,9 +4948,11 @@ unit:BTU_IT-PER-LB-DEG_R
     qudt:exponent 1 ;
     qudt:hasUnit unit:BTU_IT ;
   ] ;
+  qudt:hasQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:hasQuantityKind quantitykind:SpecificHeatCapacity ;
   qudt:symbol "Btu{IT}/(lbm·°R)" ;
   qudt:ucumCode "[Btu_IT].[lb_av]-1.[degR]-1"^^qudt:UCUMcs ;
+  qudt:unitForQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:unitForQuantityKind quantitykind:SpecificHeatCapacity ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "British Thermal Unit (international Definition) per Pound Mass Degree Rankine"@en ;
@@ -5362,7 +5370,7 @@ unit:BTU_MEAN
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA113"^^xsd:anyURI ;
   qudt:plainTextDescription "unit of the heat energy according to the Imperial system of units" ;
   qudt:scalingOf unit:J ;
-  qudt:symbol "BTU{mean}" ;
+  qudt:symbol "Btu{mean}" ;
   qudt:ucumCode "[Btu_m]"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "J39" ;
   qudt:unitForQuantityKind quantitykind:ThermalEnergy ;
@@ -5622,12 +5630,14 @@ unit:BTU_TH-PER-DEG_F
     qudt:exponent 1 ;
     qudt:hasUnit unit:BTU_TH ;
   ] ;
+  qudt:hasQuantityKind quantitykind:HeatCapacity ;
   qudt:hasQuantityKind quantitykind:ThermalCapacitance ;
   qudt:iec61360Code "0112/2///62720#UAB272" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAB272"^^xsd:anyURI ;
   qudt:symbol "Btu{th}/°F" ;
   qudt:ucumCode "[Btu_th].[degF]-1"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "N61" ;
+  qudt:unitForQuantityKind quantitykind:HeatCapacity ;
   qudt:unitForQuantityKind quantitykind:ThermalCapacitance ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "British Thermal Unit (thermochemical Definition) per Degree Fahrenheit"@en ;
@@ -5649,12 +5659,14 @@ unit:BTU_TH-PER-DEG_R
     qudt:exponent 1 ;
     qudt:hasUnit unit:BTU_TH ;
   ] ;
+  qudt:hasQuantityKind quantitykind:HeatCapacity ;
   qudt:hasQuantityKind quantitykind:ThermalCapacitance ;
   qudt:iec61360Code "0112/2///62720#UAB274" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAB274"^^xsd:anyURI ;
   qudt:symbol "Btu{th}/°R" ;
   qudt:ucumCode "[Btu_th].[degR]-1"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "N63" ;
+  qudt:unitForQuantityKind quantitykind:HeatCapacity ;
   qudt:unitForQuantityKind quantitykind:ThermalCapacitance ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "British Thermal Unit (thermochemical Definition) per Degree Rankine"@en ;
@@ -5946,6 +5958,7 @@ unit:BTU_TH-PER-LB-DEG_F
     qudt:exponent 1 ;
     qudt:hasUnit unit:BTU_TH ;
   ] ;
+  qudt:hasQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:hasQuantityKind quantitykind:SpecificEntropy ;
   qudt:hasQuantityKind quantitykind:SpecificHeatCapacity ;
   qudt:iec61360Code "0112/2///62720#UAA127" ;
@@ -5956,6 +5969,7 @@ unit:BTU_TH-PER-LB-DEG_F
   qudt:symbol "Btu{th}/(lbm·°F)" ;
   qudt:ucumCode "[Btu_th].[lb_av]-1.[degF]-1"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "J50" ;
+  qudt:unitForQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:unitForQuantityKind quantitykind:SpecificEntropy ;
   qudt:unitForQuantityKind quantitykind:SpecificHeatCapacity ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -5987,11 +6001,13 @@ unit:BTU_TH-PER-LB-DEG_R
     qudt:hasUnit unit:BTU_TH ;
   ] ;
   qudt:hasQuantityKind quantitykind:MassicHeatCapacity ;
+  qudt:hasQuantityKind quantitykind:SpecificHeatCapacity ;
   qudt:iec61360Code "0112/2///62720#UAB275" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAB275"^^xsd:anyURI ;
   qudt:symbol "Btu{th}/(lbm·°R)" ;
   qudt:ucumCode "[Btu_th].[lb_av]-1.[degR]-1"^^qudt:UCUMcs ;
   qudt:unitForQuantityKind quantitykind:MassicHeatCapacity ;
+  qudt:unitForQuantityKind quantitykind:SpecificHeatCapacity ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "British Thermal Unit (thermochemical Definition) per Pound Mass Degree Rankine"@en ;
   rdfs:label "British Thermal Unit (thermochemical Definition) per Pound Mass Degree Rankine" .
@@ -7698,6 +7714,7 @@ unit:CAL_IT-PER-GM-DEG_C
     qudt:exponent 1 ;
     qudt:hasUnit unit:CAL_IT ;
   ] ;
+  qudt:hasQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:hasQuantityKind quantitykind:SpecificEntropy ;
   qudt:hasQuantityKind quantitykind:SpecificHeatCapacity ;
   qudt:iec61360Code "0112/2///62720#UAA362" ;
@@ -7706,6 +7723,7 @@ unit:CAL_IT-PER-GM-DEG_C
   qudt:symbol "cal{IT}/(g·°C)" ;
   qudt:ucumCode "cal_IT.g-1.Cel-1"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "J76" ;
+  qudt:unitForQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:unitForQuantityKind quantitykind:SpecificEntropy ;
   qudt:unitForQuantityKind quantitykind:SpecificHeatCapacity ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -7736,6 +7754,7 @@ unit:CAL_IT-PER-GM-K
     qudt:exponent 1 ;
     qudt:hasUnit unit:CAL_IT ;
   ] ;
+  qudt:hasQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:hasQuantityKind quantitykind:SpecificEntropy ;
   qudt:hasQuantityKind quantitykind:SpecificHeatCapacity ;
   qudt:iec61360Code "0112/2///62720#UAA363" ;
@@ -7744,6 +7763,7 @@ unit:CAL_IT-PER-GM-K
   qudt:symbol "cal{IT}/(g·K)" ;
   qudt:ucumCode "cal_IT.g-1.K-1"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "D76" ;
+  qudt:unitForQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:unitForQuantityKind quantitykind:SpecificEntropy ;
   qudt:unitForQuantityKind quantitykind:SpecificHeatCapacity ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -8125,6 +8145,7 @@ unit:CAL_TH-PER-GM-DEG_C
     qudt:exponent 1 ;
     qudt:hasUnit unit:CAL_TH ;
   ] ;
+  qudt:hasQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:hasQuantityKind quantitykind:SpecificEntropy ;
   qudt:hasQuantityKind quantitykind:SpecificHeatCapacity ;
   qudt:iec61360Code "0112/2///62720#UAA366" ;
@@ -8133,6 +8154,7 @@ unit:CAL_TH-PER-GM-DEG_C
   qudt:symbol "cal/(g·°C)" ;
   qudt:ucumCode "cal_th.g-1.Cel-1"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "J79" ;
+  qudt:unitForQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:unitForQuantityKind quantitykind:SpecificEntropy ;
   qudt:unitForQuantityKind quantitykind:SpecificHeatCapacity ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -8165,6 +8187,7 @@ unit:CAL_TH-PER-GM-K
     qudt:exponent 1 ;
     qudt:hasUnit unit:CAL_TH ;
   ] ;
+  qudt:hasQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:hasQuantityKind quantitykind:SpecificEntropy ;
   qudt:hasQuantityKind quantitykind:SpecificHeatCapacity ;
   qudt:iec61360Code "0112/2///62720#UAA367" ;
@@ -8175,6 +8198,7 @@ unit:CAL_TH-PER-GM-K
   qudt:symbol "cal/(g·K)" ;
   qudt:ucumCode "cal_th.g-1.K-1"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "D37" ;
+  qudt:unitForQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:unitForQuantityKind quantitykind:SpecificEntropy ;
   qudt:unitForQuantityKind quantitykind:SpecificHeatCapacity ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -10426,7 +10450,7 @@ unit:CCY_LAK
   qudt:currencyNumber "418" ;
   qudt:hasDimensionVector qkdv:A0E0L0I0M0H0T0D1 ;
   qudt:hasQuantityKind quantitykind:Currency ;
-  qudt:symbol " ₭" ;
+  qudt:symbol "₭" ;
   qudt:unitForQuantityKind quantitykind:Currency ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q200055> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -12739,6 +12763,7 @@ unit:COUNT
   qudt:hasQuantityKind quantitykind:Piece ;
   qudt:hasQuantityKind quantitykind:Population ;
   qudt:hasQuantityKind quantitykind:Turns ;
+  qudt:symbol "#" ;
   qudt:unitForQuantityKind quantitykind:Count ;
   qudt:unitForQuantityKind quantitykind:MassNumber ;
   qudt:unitForQuantityKind quantitykind:NeutronNumber ;
@@ -14956,7 +14981,7 @@ unit:CentiM_H2O
     column with a height of 1 centimetre
   """ ;
   qudt:scalingOf unit:PA ;
-  qudt:symbol "cmH₂0" ;
+  qudt:symbol "cmH₂O" ;
   qudt:ucumCode "cm[H2O]"^^qudt:UCUMcs ;
   qudt:udunitsCode "cmH2O" ;
   qudt:udunitsCode "cm_H2O" ;
@@ -15373,7 +15398,7 @@ unit:DAY
   qudt:dbpediaMatch "http://dbpedia.org/resource/Day"^^xsd:anyURI ;
   qudt:definedUnitOfSystem sou:USCS ;
   qudt:hasDimensionVector qkdv:A0E0L0I0M0H0T1D0 ;
-  qudt:hasQuantityKind quantitykind:BiodegredationHalfLife ;
+  qudt:hasQuantityKind quantitykind:BiodegradationHalfLife ;
   qudt:hasQuantityKind quantitykind:FishBiotransformationHalfLife ;
   qudt:hasQuantityKind quantitykind:HalfLife ;
   qudt:hasQuantityKind quantitykind:MeanLifetime ;
@@ -15388,7 +15413,7 @@ unit:DAY
   qudt:ucumCode "d"^^qudt:UCUMcs ;
   qudt:udunitsCode "d" ;
   qudt:uneceCommonCode "DAY" ;
-  qudt:unitForQuantityKind quantitykind:BiodegredationHalfLife ;
+  qudt:unitForQuantityKind quantitykind:BiodegradationHalfLife ;
   qudt:unitForQuantityKind quantitykind:FishBiotransformationHalfLife ;
   qudt:unitForQuantityKind quantitykind:HalfLife ;
   qudt:unitForQuantityKind quantitykind:MeanLifetime ;
@@ -20114,9 +20139,11 @@ unit:EV-PER-K
     qudt:hasUnit unit:EV ;
   ] ;
   qudt:hasQuantityKind quantitykind:HeatCapacity ;
+  qudt:hasQuantityKind quantitykind:ThermalCapacitance ;
   qudt:symbol "eV/K" ;
   qudt:ucumCode "eV.K-1"^^qudt:UCUMcs ;
   qudt:unitForQuantityKind quantitykind:HeatCapacity ;
+  qudt:unitForQuantityKind quantitykind:ThermalCapacitance ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Electron Volt per Kelvin"@en ;
   rdfs:label "Electron Volt per Kelvin" .
@@ -21209,6 +21236,7 @@ unit:FRACTION
   qudt:conversionMultiplier 1.0 ;
   qudt:conversionMultiplierSN 1.0E0 ;
   qudt:hasDimensionVector qkdv:A0E0L0I0M0H0T0D1 ;
+  qudt:hasQuantityKind quantitykind:Absorptance ;
   qudt:hasQuantityKind quantitykind:AmountOfSubstanceFraction ;
   qudt:hasQuantityKind quantitykind:BioconcentrationFactor ;
   qudt:hasQuantityKind quantitykind:CoefficientOfPerformance ;
@@ -21252,6 +21280,7 @@ unit:FRACTION
   qudt:plainTextDescription "Fraction is a unit for 'Dimensionless Ratio' expressed as the value of the ratio itself." ;
   qudt:symbol "÷" ;
   qudt:ucumCode "{fraction}"^^qudt:UCUMcs ;
+  qudt:unitForQuantityKind quantitykind:Absorptance ;
   qudt:unitForQuantityKind quantitykind:AmountOfSubstanceFraction ;
   qudt:unitForQuantityKind quantitykind:BioconcentrationFactor ;
   qudt:unitForQuantityKind quantitykind:CoefficientOfPerformance ;
@@ -22923,7 +22952,7 @@ unit:FT_H2O
   qudt:iec61360Code "0112/2///62720#UAA463" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA463"^^xsd:anyURI ;
   qudt:scalingOf unit:PA ;
-  qudt:symbol "ftH₂0" ;
+  qudt:symbol "ftH₂O" ;
   qudt:ucumCode "[ft_i'H2O]"^^qudt:UCUMcs ;
   qudt:udunitsCode "ftH2O" ;
   qudt:udunitsCode "fth2o" ;
@@ -23588,7 +23617,7 @@ unit:GALILEO
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAB042"^^xsd:anyURI ;
   qudt:informativeReference "https://en.wikipedia.org/wiki/Gal?oldid=482010741"^^xsd:anyURI ;
   qudt:omUnit <http://www.ontology-of-units-of-measure.org/resource/om-2/gal> ;
-  qudt:plainTextDescription "CGS unit of acceleration called gal with the definition: 1 Gal = 1 cm/s" ;
+  qudt:plainTextDescription "CGS unit of acceleration called galileo with the definition: 1 Gal = 1 cm/s²" ;
   qudt:symbol "Gal" ;
   qudt:ucumCode "Gal"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "A76" ;
@@ -27923,7 +27952,6 @@ unit:GRAIN-PER-GAL_IMP
   qudt:hasQuantityKind quantitykind:MassDensity ;
   qudt:symbol "gr{UK}/gal{Imp}" ;
   qudt:ucumCode "[gr].[gal_br]-1"^^qudt:UCUMcs ;
-  qudt:uneceCommonCode "K41" ;
   qudt:unitForQuantityKind quantitykind:Density ;
   qudt:unitForQuantityKind quantitykind:MassDensity ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -29108,6 +29136,7 @@ unit:GigaOHM
   qudt:conversionMultiplier 1000000000.0 ;
   qudt:conversionMultiplierSN 1.0E9 ;
   qudt:hasDimensionVector qkdv:A0E-2L2I0M1H0T-3D0 ;
+  qudt:hasQuantityKind quantitykind:ElectricalResistance ;
   qudt:hasQuantityKind quantitykind:Resistance ;
   qudt:iec61360Code "0112/2///62720#UAA147" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA147"^^xsd:anyURI ;
@@ -29117,6 +29146,7 @@ unit:GigaOHM
   qudt:symbol "GΩ" ;
   qudt:ucumCode "GOhm"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "A87" ;
+  qudt:unitForQuantityKind quantitykind:ElectricalResistance ;
   qudt:unitForQuantityKind quantitykind:Resistance ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q94479580> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -31070,14 +31100,18 @@ unit:HectoPA-PER-K
     qudt:exponent 1 ;
     qudt:hasUnit unit:HectoPA ;
   ] ;
+  qudt:hasQuantityKind quantitykind:MixingLineSlope ;
   qudt:hasQuantityKind quantitykind:PressureCoefficient ;
+  qudt:hasQuantityKind quantitykind:SaturationVapourPressureSlope ;
   qudt:iec61360Code "0112/2///62720#UAA528" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA528"^^xsd:anyURI ;
   qudt:plainTextDescription "100-fold of the SI derived unit pascal divided by the SI base unit kelvin" ;
   qudt:symbol "hPa/K" ;
   qudt:ucumCode "hPa.K-1"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "F82" ;
+  qudt:unitForQuantityKind quantitykind:MixingLineSlope ;
   qudt:unitForQuantityKind quantitykind:PressureCoefficient ;
+  qudt:unitForQuantityKind quantitykind:SaturationVapourPressureSlope ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Ettopascal per Kelvin"@it ;
   rdfs:label "Hectopascal na Kelvin"@cs ;
@@ -32622,11 +32656,13 @@ unit:J-PER-GM-DEG_C
     qudt:exponent 1 ;
     qudt:hasUnit unit:J ;
   ] ;
+  qudt:hasQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:hasQuantityKind quantitykind:SpecificEntropy ;
   qudt:hasQuantityKind quantitykind:SpecificHeatCapacity ;
   qudt:plainTextDescription "Unit for expressing the specific heat capacity." ;
   qudt:symbol "J/(g·°C)" ;
   qudt:ucumCode "J.g-1.Cel-1"^^qudt:UCUMcs ;
+  qudt:unitForQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:unitForQuantityKind quantitykind:SpecificEntropy ;
   qudt:unitForQuantityKind quantitykind:SpecificHeatCapacity ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -32668,12 +32704,14 @@ unit:J-PER-GM-K
     qudt:exponent 1 ;
     qudt:hasUnit unit:J ;
   ] ;
+  qudt:hasQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:hasQuantityKind quantitykind:SpecificEntropy ;
   qudt:hasQuantityKind quantitykind:SpecificHeatCapacity ;
   qudt:latexSymbol "$\\frac{J}{g \\cdot K}$"^^qudt:LatexString ;
   qudt:plainTextDescription "Unit for expressing the specific heat capacity." ;
   qudt:symbol "J/(g·K)" ;
   qudt:ucumCode "J.g-1.K-1"^^qudt:UCUMcs ;
+  qudt:unitForQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:unitForQuantityKind quantitykind:SpecificEntropy ;
   qudt:unitForQuantityKind quantitykind:SpecificHeatCapacity ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -32748,19 +32786,23 @@ unit:J-PER-K
     qudt:exponent 1 ;
     qudt:hasUnit unit:J ;
   ] ;
+  qudt:hasQuantityKind quantitykind:EnergyPerTemperature ;
   qudt:hasQuantityKind quantitykind:Entropy ;
   qudt:hasQuantityKind quantitykind:HeatCapacity ;
   qudt:hasQuantityKind quantitykind:MassieuFunction ;
   qudt:hasQuantityKind quantitykind:PlanckFunction ;
+  qudt:hasQuantityKind quantitykind:ThermalCapacitance ;
   qudt:iec61360Code "0112/2///62720#UAA173" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA173"^^xsd:anyURI ;
   qudt:symbol "J/K" ;
   qudt:ucumCode "J.K-1"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "JE" ;
+  qudt:unitForQuantityKind quantitykind:EnergyPerTemperature ;
   qudt:unitForQuantityKind quantitykind:Entropy ;
   qudt:unitForQuantityKind quantitykind:HeatCapacity ;
   qudt:unitForQuantityKind quantitykind:MassieuFunction ;
   qudt:unitForQuantityKind quantitykind:PlanckFunction ;
+  qudt:unitForQuantityKind quantitykind:ThermalCapacitance ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q21393312> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Dżul na Kelwin"@pl ;
@@ -32861,11 +32903,13 @@ unit:J-PER-KiloGM-DEG_C
     qudt:exponent 1 ;
     qudt:hasUnit unit:J ;
   ] ;
+  qudt:hasQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:hasQuantityKind quantitykind:SpecificEntropy ;
   qudt:hasQuantityKind quantitykind:SpecificHeatCapacity ;
   qudt:plainTextDescription "Unit for expressing the specific heat capacity." ;
   qudt:symbol "J/(kg·°C)" ;
   qudt:ucumCode "J.kg-1.Cel-1"^^qudt:UCUMcs ;
+  qudt:unitForQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:unitForQuantityKind quantitykind:SpecificEntropy ;
   qudt:unitForQuantityKind quantitykind:SpecificHeatCapacity ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -32915,6 +32959,7 @@ unit:J-PER-KiloGM-K
     qudt:exponent 1 ;
     qudt:hasUnit unit:J ;
   ] ;
+  qudt:hasQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:hasQuantityKind quantitykind:SpecificEntropy ;
   qudt:hasQuantityKind quantitykind:SpecificHeatCapacity ;
   qudt:iec61360Code "0112/2///62720#UAA176" ;
@@ -32923,6 +32968,7 @@ unit:J-PER-KiloGM-K
   qudt:symbol "J/(kg·K)" ;
   qudt:ucumCode "J.kg-1.K-1"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "B11" ;
+  qudt:unitForQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:unitForQuantityKind quantitykind:SpecificEntropy ;
   qudt:unitForQuantityKind quantitykind:SpecificHeatCapacity ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q3085309> ;
@@ -33168,7 +33214,7 @@ unit:J-PER-M2-SEC0dot5-K
   qudt:applicableSystem sou:SI ;
   qudt:conversionMultiplier 1.0 ;
   qudt:conversionMultiplierSN 1.0E0 ;
-  qudt:hasDimensionVector qkdv:A0E-2L2I0M1H-1T-2dot5D0 ;
+  qudt:hasDimensionVector qkdv:A0E0L0I0M1H-1T-2dot5D0 ;
   qudt:hasFactorUnit [
     a qudt:FactorUnit ;
     qudt:exponent -0.5 ;
@@ -33190,13 +33236,15 @@ unit:J-PER-M2-SEC0dot5-K
     qudt:hasUnit unit:J ;
   ] ;
   qudt:hasQuantityKind quantitykind:ThermalInertia ;
-  qudt:plainTextDescription """A unit of thermal inertia measured as Joules per meter squared per square root Seconds per degree
-    Kelvin
+  qudt:plainTextDescription """The SI unit of thermal inertia (thermal effusivity): joule per square metre per square root of second
+    per kelvin, J·m⁻²·s⁻⁰·⁵·K⁻¹, equivalent to W·s⁰·⁵·m⁻²·K⁻¹.
   """ ;
+  qudt:symbol "J/(m²·√s·K)" ;
   qudt:unitForQuantityKind quantitykind:ThermalInertia ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
-  rdfs:label "Joules per Meter Squared Sqrt(second) Degree Kelvin"@en ;
-  rdfs:label "Joules per Meter Squared Sqrt(second) Degree Kelvin" .
+  rdfs:label "Joule per Square Meter Square Root Second Kelvin"@en-US ;
+  rdfs:label "Joule per Square Metre Square Root Second Kelvin"@en ;
+  rdfs:label "Joule per Square Metre Square Root Second Kelvin" .
 
 unit:J-PER-M2-SEC0pt5-K
   a qudt:DerivedUnit, qudt:Unit ;
@@ -33206,7 +33254,7 @@ unit:J-PER-M2-SEC0pt5-K
   qudt:conversionMultiplierSN 1.0E0 ;
   qudt:deprecated true ;
   qudt:deprecatedInVersion "3.3.0" ;
-  qudt:hasDimensionVector qkdv:A0E-2L2I0M1H-1T-2dot5D0 ;
+  qudt:hasDimensionVector qkdv:A0E0L0I0M1H-1T-2dot5D0 ;
   qudt:hasFactorUnit [
     a qudt:FactorUnit ;
     qudt:exponent -0.5 ;
@@ -33821,6 +33869,8 @@ unit:K
   qudt:hasQuantityKind quantitykind:CorrelatedColorTemperature ;
   qudt:hasQuantityKind quantitykind:CurieTemperature ;
   qudt:hasQuantityKind quantitykind:DebyeTemperature ;
+  qudt:hasQuantityKind quantitykind:DewPointTemperature ;
+  qudt:hasQuantityKind quantitykind:DryBulbTemperature ;
   qudt:hasQuantityKind quantitykind:FermiTemperature ;
   qudt:hasQuantityKind quantitykind:FlashPoint ;
   qudt:hasQuantityKind quantitykind:MeltingPoint ;
@@ -33829,6 +33879,7 @@ unit:K
   qudt:hasQuantityKind quantitykind:Temperature ;
   qudt:hasQuantityKind quantitykind:TemperatureDifference ;
   qudt:hasQuantityKind quantitykind:ThermodynamicTemperature ;
+  qudt:hasQuantityKind quantitykind:WetBulbTemperature ;
   qudt:iec61360Code "0112/2///62720#UAA185" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA185"^^xsd:anyURI ;
   qudt:informativeReference "https://en.wikipedia.org/wiki/Kelvin?oldid=495075694"^^xsd:anyURI ;
@@ -33842,6 +33893,8 @@ unit:K
   qudt:unitForQuantityKind quantitykind:CorrelatedColorTemperature ;
   qudt:unitForQuantityKind quantitykind:CurieTemperature ;
   qudt:unitForQuantityKind quantitykind:DebyeTemperature ;
+  qudt:unitForQuantityKind quantitykind:DewPointTemperature ;
+  qudt:unitForQuantityKind quantitykind:DryBulbTemperature ;
   qudt:unitForQuantityKind quantitykind:FermiTemperature ;
   qudt:unitForQuantityKind quantitykind:FlashPoint ;
   qudt:unitForQuantityKind quantitykind:MeltingPoint ;
@@ -33850,6 +33903,7 @@ unit:K
   qudt:unitForQuantityKind quantitykind:Temperature ;
   qudt:unitForQuantityKind quantitykind:TemperatureDifference ;
   qudt:unitForQuantityKind quantitykind:ThermodynamicTemperature ;
+  qudt:unitForQuantityKind quantitykind:WetBulbTemperature ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q11579> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Kelvin"@cs ;
@@ -36062,10 +36116,12 @@ unit:KiloCAL-PER-GM-DEG_C
     qudt:exponent 1 ;
     qudt:hasUnit unit:KiloCAL ;
   ] ;
+  qudt:hasQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:hasQuantityKind quantitykind:SpecificEntropy ;
   qudt:hasQuantityKind quantitykind:SpecificHeatCapacity ;
   qudt:symbol "kcal/(g·°C)" ;
   qudt:ucumCode "kcal.g-1.Cel-1"^^qudt:UCUMcs ;
+  qudt:unitForQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:unitForQuantityKind quantitykind:SpecificEntropy ;
   qudt:unitForQuantityKind quantitykind:SpecificHeatCapacity ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -36084,6 +36140,7 @@ unit:KiloCAL-PER-MIN
   qudt:conversionMultiplier 69.73333333333333333333333333333335 ;
   qudt:conversionMultiplierSN 6.973333333333333333333333333333335E1 ;
   qudt:definedUnitOfSystem sou:USCS ;
+  qudt:exactMatch unit:KiloCAL_TH-PER-MIN ;
   qudt:expression "$kcal/min$"^^qudt:LatexString ;
   qudt:hasDimensionVector qkdv:A0E0L2I0M1H0T-3D0 ;
   qudt:hasFactorUnit [
@@ -36191,6 +36248,7 @@ unit:KiloCAL-PER-SEC
   qudt:conversionMultiplier 4184.0 ;
   qudt:conversionMultiplierSN 4.184E3 ;
   qudt:definedUnitOfSystem sou:USCS ;
+  qudt:exactMatch unit:KiloCAL_TH-PER-SEC ;
   qudt:expression "$kcal/s$"^^qudt:LatexString ;
   qudt:hasDimensionVector qkdv:A0E0L2I0M1H0T-3D0 ;
   qudt:hasFactorUnit [
@@ -36261,12 +36319,14 @@ unit:KiloCAL_IT-PER-GM-K
     qudt:hasUnit unit:KiloCAL_IT ;
   ] ;
   qudt:hasQuantityKind quantitykind:MassicHeatCapacity ;
+  qudt:hasQuantityKind quantitykind:SpecificHeatCapacity ;
   qudt:iec61360Code "0112/2///62720#UAB455" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAB455"^^xsd:anyURI ;
   qudt:symbol "kcal{IT}/(g·K)" ;
   qudt:ucumCode "kcal_IT.g-1.K-1"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "N65" ;
   qudt:unitForQuantityKind quantitykind:MassicHeatCapacity ;
+  qudt:unitForQuantityKind quantitykind:SpecificHeatCapacity ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Kilo International Table Calorie per Gram Kelvin"@en ;
   rdfs:label "Kilo International Table Calorie per Gram Kelvin" .
@@ -36403,6 +36463,7 @@ unit:KiloCAL_TH-PER-MIN
   qudt:applicableSystem sou:USCS ;
   qudt:conversionMultiplier 69.73333333333333333333333333333335 ;
   qudt:conversionMultiplierSN 6.973333333333333333333333333333335E1 ;
+  qudt:exactMatch unit:KiloCAL-PER-MIN ;
   qudt:hasDimensionVector qkdv:A0E0L2I0M1H0T-3D0 ;
   qudt:hasFactorUnit [
     a qudt:FactorUnit ;
@@ -36434,6 +36495,7 @@ unit:KiloCAL_TH-PER-SEC
   qudt:applicableSystem sou:USCS ;
   qudt:conversionMultiplier 4184.0 ;
   qudt:conversionMultiplierSN 4.184E3 ;
+  qudt:exactMatch unit:KiloCAL-PER-SEC ;
   qudt:hasDimensionVector qkdv:A0E0L2I0M1H0T-3D0 ;
   qudt:hasFactorUnit [
     a qudt:FactorUnit ;
@@ -36547,14 +36609,14 @@ unit:KiloCubicFT
   qudt:conversionMultiplierSN 2.8316846592E1 ;
   qudt:definedUnitOfSystem sou:IMPERIAL ;
   qudt:definedUnitOfSystem sou:USCS ;
-  qudt:expression "$kft^{3}$"^^qudt:LatexString ;
+  qudt:expression "$k(ft^{3})$"^^qudt:LatexString ;
   qudt:hasDimensionVector qkdv:A0E0L3I0M0H0T0D0 ;
   qudt:hasQuantityKind quantitykind:LiquidVolume ;
   qudt:hasQuantityKind quantitykind:Volume ;
   qudt:prefix prefix:Kilo ;
   qudt:scalingOf unit:FT3 ;
   qudt:symbol "k(ft³)" ;
-  qudt:ucumCode "k[ft_i]3"^^qudt:UCUMcs ;
+  qudt:ucumCode "1000.[ft_i]3"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "FC" ;
   qudt:unitForQuantityKind quantitykind:LiquidVolume ;
   qudt:unitForQuantityKind quantitykind:Volume ;
@@ -36690,6 +36752,7 @@ unit:KiloGM
   qudt:hasQuantityKind quantitykind:CO2Equivalent ;
   qudt:hasQuantityKind quantitykind:Mass ;
   qudt:hasQuantityKind quantitykind:MassEquivalent ;
+  qudt:hasQuantityKind quantitykind:MolecularMass ;
   qudt:iec61360Code "0112/2///62720#UAA594" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA594"^^xsd:anyURI ;
   qudt:informativeReference "https://en.wikipedia.org/wiki/Kilogram?oldid=493633626"^^xsd:anyURI ;
@@ -36707,6 +36770,7 @@ unit:KiloGM
   qudt:unitForQuantityKind quantitykind:CO2Equivalent ;
   qudt:unitForQuantityKind quantitykind:Mass ;
   qudt:unitForQuantityKind quantitykind:MassEquivalent ;
+  qudt:unitForQuantityKind quantitykind:MolecularMass ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q11570> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Chiliogramma"@la ;
@@ -38573,6 +38637,7 @@ unit:KiloGM-PER-M2
   qudt:hasQuantityKind quantitykind:BodyMassIndex ;
   qudt:hasQuantityKind quantitykind:MassPerArea ;
   qudt:hasQuantityKind quantitykind:MeanMassRange ;
+  qudt:hasQuantityKind quantitykind:SurfaceDensity ;
   qudt:hasReciprocalUnit unit:M2-PER-KiloGM ;
   qudt:iec61360Code "0112/2///62720#UAA617" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA617"^^xsd:anyURI ;
@@ -38582,6 +38647,7 @@ unit:KiloGM-PER-M2
   qudt:unitForQuantityKind quantitykind:BodyMassIndex ;
   qudt:unitForQuantityKind quantitykind:MassPerArea ;
   qudt:unitForQuantityKind quantitykind:MeanMassRange ;
+  qudt:unitForQuantityKind quantitykind:SurfaceDensity ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q25377184> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Chiliogramma per Metrum Quadratum"@la ;
@@ -40431,6 +40497,7 @@ unit:KiloJ-PER-KiloGM-K
     qudt:exponent 1 ;
     qudt:hasUnit unit:KiloJ ;
   ] ;
+  qudt:hasQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:hasQuantityKind quantitykind:SpecificEntropy ;
   qudt:hasQuantityKind quantitykind:SpecificHeatCapacity ;
   qudt:iec61360Code "0112/2///62720#UAA571" ;
@@ -40441,6 +40508,7 @@ unit:KiloJ-PER-KiloGM-K
   qudt:symbol "kJ/(kg·K)" ;
   qudt:ucumCode "kJ.kg-1.K-1"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "B43" ;
+  qudt:unitForQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:unitForQuantityKind quantitykind:SpecificEntropy ;
   qudt:unitForQuantityKind quantitykind:SpecificHeatCapacity ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q108834064> ;
@@ -42054,6 +42122,7 @@ unit:KiloOHM
   qudt:conversionMultiplier 1000.0 ;
   qudt:conversionMultiplierSN 1.0E3 ;
   qudt:hasDimensionVector qkdv:A0E-2L2I0M1H0T-3D0 ;
+  qudt:hasQuantityKind quantitykind:ElectricalResistance ;
   qudt:hasQuantityKind quantitykind:Resistance ;
   qudt:iec61360Code "0112/2///62720#UAA555" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA555"^^xsd:anyURI ;
@@ -42063,6 +42132,7 @@ unit:KiloOHM
   qudt:symbol "kΩ" ;
   qudt:ucumCode "kOhm"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "B49" ;
+  qudt:unitForQuantityKind quantitykind:ElectricalResistance ;
   qudt:unitForQuantityKind quantitykind:Resistance ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q25668612> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -42362,6 +42432,7 @@ unit:KiloPA-PER-K
     qudt:hasUnit unit:KiloPA ;
   ] ;
   qudt:hasQuantityKind quantitykind:PressureCoefficient ;
+  qudt:hasQuantityKind quantitykind:SaturationVapourPressureSlope ;
   qudt:iec61360Code "0112/2///62720#UAA576" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA576"^^xsd:anyURI ;
   qudt:plainTextDescription "1 000-fold of the SI derived unit pascal divided by the SI base unit kelvin" ;
@@ -42369,6 +42440,7 @@ unit:KiloPA-PER-K
   qudt:ucumCode "kPa.K-1"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "F83" ;
   qudt:unitForQuantityKind quantitykind:PressureCoefficient ;
+  qudt:unitForQuantityKind quantitykind:SaturationVapourPressureSlope ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Chilopascal per Kelvin"@it ;
   rdfs:label "Kilopascal na Kelvin"@cs ;
@@ -49316,6 +49388,7 @@ unit:M
   qudt:dbpediaMatch "http://dbpedia.org/resource/Metre"^^xsd:anyURI ;
   qudt:definedUnitOfSystem sou:SI ;
   qudt:hasDimensionVector qkdv:A0E0L1I0M0H0T0D0 ;
+  qudt:hasQuantityKind quantitykind:Distance ;
   qudt:hasQuantityKind quantitykind:ElevationRelativeToNAP ;
   qudt:hasQuantityKind quantitykind:GeopotentialHeight ;
   qudt:hasQuantityKind quantitykind:Length ;
@@ -49331,6 +49404,7 @@ unit:M
   qudt:ucumCode "m"^^qudt:UCUMcs ;
   qudt:udunitsCode "m" ;
   qudt:uneceCommonCode "MTR" ;
+  qudt:unitForQuantityKind quantitykind:Distance ;
   qudt:unitForQuantityKind quantitykind:ElevationRelativeToNAP ;
   qudt:unitForQuantityKind quantitykind:GeopotentialHeight ;
   qudt:unitForQuantityKind quantitykind:Length ;
@@ -51844,10 +51918,12 @@ unit:M2-PER-SEC2-K
     qudt:exponent 2 ;
     qudt:hasUnit unit:M ;
   ] ;
+  qudt:hasQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:hasQuantityKind quantitykind:SpecificHeatCapacity ;
   qudt:plainTextDescription "Unit for expressing the specific heat capacity." ;
   qudt:symbol "m²/(s²·K)" ;
   qudt:ucumCode "m2.s-2.K-1"^^qudt:UCUMcs ;
+  qudt:unitForQuantityKind quantitykind:MassicHeatCapacity ;
   qudt:unitForQuantityKind quantitykind:SpecificHeatCapacity ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Kvadratni Meter na Kvadratni Sekunda Kelvin"@sl ;
@@ -52184,6 +52260,8 @@ unit:M3
     qudt:exponent 3 ;
     qudt:hasUnit unit:M ;
   ] ;
+  qudt:hasQuantityKind quantitykind:DryVolume ;
+  qudt:hasQuantityKind quantitykind:LiquidVolume ;
   qudt:hasQuantityKind quantitykind:SectionModulus ;
   qudt:hasQuantityKind quantitykind:Volume ;
   qudt:hasReciprocalUnit unit:PER-M3 ;
@@ -52193,6 +52271,8 @@ unit:M3
   qudt:symbol "m³" ;
   qudt:ucumCode "m3"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "MTQ" ;
+  qudt:unitForQuantityKind quantitykind:DryVolume ;
+  qudt:unitForQuantityKind quantitykind:LiquidVolume ;
   qudt:unitForQuantityKind quantitykind:SectionModulus ;
   qudt:unitForQuantityKind quantitykind:Volume ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q25517> ;
@@ -53129,6 +53209,7 @@ unit:M3-PER-SEC
     qudt:hasUnit unit:M ;
   ] ;
   qudt:hasQuantityKind quantitykind:RecombinationCoefficient ;
+  qudt:hasQuantityKind quantitykind:VolumeFlowRate ;
   qudt:hasQuantityKind quantitykind:VolumePerTime ;
   qudt:iec61360Code "0112/2///62720#UAA772" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA772"^^xsd:anyURI ;
@@ -53136,6 +53217,7 @@ unit:M3-PER-SEC
   qudt:ucumCode "m3.s-1"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "MQS" ;
   qudt:unitForQuantityKind quantitykind:RecombinationCoefficient ;
+  qudt:unitForQuantityKind quantitykind:VolumeFlowRate ;
   qudt:unitForQuantityKind quantitykind:VolumePerTime ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q794261> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -53973,11 +54055,16 @@ unit:MIL_Length
   qudt:conversionMultiplierSN 2.54E-5 ;
   qudt:definedUnitOfSystem sou:IMPERIAL ;
   qudt:definedUnitOfSystem sou:USCS ;
+  qudt:exactMatch unit:MilliIN ;
   qudt:hasDimensionVector qkdv:A0E0L1I0M0H0T0D0 ;
   qudt:hasQuantityKind quantitykind:Distance ;
+  qudt:hasQuantityKind quantitykind:Length ;
   qudt:scalingOf unit:IN ;
   qudt:symbol "mil" ;
+  qudt:ucumCode "[mil_i]"^^qudt:UCUMcs ;
   qudt:unitForQuantityKind quantitykind:Distance ;
+  qudt:unitForQuantityKind quantitykind:Length ;
+  qudt:wikidataMatch <http://www.wikidata.org/entity/Q100039658> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Mil"@en ;
   rdfs:label "Mil" .
@@ -54389,8 +54476,9 @@ unit:MI_US2
 
 unit:MO
   a qudt:Unit ;
-  dcterms:description """A unit of time corresponding approximately to one cycle of the moon's phases, or about 30 days or 4
-    weeks. Also known as the 'Synodic Month' and calculated as 29.53059 days.
+  dcterms:description """A unit of time equal to one twelfth of a Julian year of 365.25 days, that is 30.4375 days or 2 629 800 s.
+    This is the month of UCUM (mo), UN/CEFACT Recommendation 20 (MON) and IEC 62720 (UAA880). For the lunar cycle of about 29.53 days,
+    use the Synodic Month.
   """ ;
   qudt:applicableSystem sou:CGS ;
   qudt:applicableSystem sou:CGS-EMU ;
@@ -54398,14 +54486,13 @@ unit:MO
   qudt:applicableSystem sou:IMPERIAL ;
   qudt:applicableSystem sou:SI ;
   qudt:applicableSystem sou:USCS ;
-  qudt:conversionMultiplier 2551442.976 ;
-  qudt:conversionMultiplierSN 2.551442976E6 ;
+  qudt:conversionMultiplier 2629800.0 ;
+  qudt:conversionMultiplierSN 2.6298E6 ;
   qudt:dbpediaMatch "http://dbpedia.org/resource/Month"^^xsd:anyURI ;
-  qudt:exactMatch unit:MO_Synodic ;
+  qudt:exactMatch unit:MO_MeanJulian ;
   qudt:hasDimensionVector qkdv:A0E0L0I0M0H0T1D0 ;
   qudt:hasQuantityKind quantitykind:Time ;
   qudt:iec61360Code "0112/2///62720#UAA880" ;
-  qudt:informativeReference "http://www.thefreedictionary.com/Synodal+month"^^xsd:anyURI ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA880"^^xsd:anyURI ;
   qudt:informativeReference "https://en.wikipedia.org/wiki/Month"^^xsd:anyURI ;
   qudt:omUnit <http://www.ontology-of-units-of-measure.org/resource/om-2/month> ;
@@ -54421,9 +54508,10 @@ unit:MO
 
 unit:MO-PER-NUM
   a qudt:DerivedUnit, qudt:Unit ;
+  dcterms:description "A unit of time per count, equal to one month (the mean Julian month of 2 629 800 s) for each item counted." ;
   qudt:applicableSystem sou:SI ;
-  qudt:conversionMultiplier 2551442.976 ;
-  qudt:conversionMultiplierSN 2.551442976E6 ;
+  qudt:conversionMultiplier 2629800.0 ;
+  qudt:conversionMultiplierSN 2.6298E6 ;
   qudt:hasDimensionVector qkdv:A0E0L0I0M0H0T1D0 ;
   qudt:hasFactorUnit [
     a qudt:FactorUnit ;
@@ -55832,6 +55920,7 @@ unit:MOMME_Textile
 
 unit:MO_MeanGREGORIAN
   a qudt:Unit ;
+  dcterms:description "A unit of time equal to one twelfth of the mean Gregorian year of 365.2425 days, that is 30.436875 days or 2 629 746 s." ;
   qudt:conversionMultiplier 2629746.0 ;
   qudt:conversionMultiplierSN 2.629746E6 ;
   qudt:hasDimensionVector qkdv:A0E0L0I0M0H0T1D0 ;
@@ -55840,7 +55929,6 @@ unit:MO_MeanGREGORIAN
   qudt:scalingOf unit:SEC ;
   qudt:symbol "mo{Gregorian}" ;
   qudt:ucumCode "mo_g"^^qudt:UCUMcs ;
-  qudt:uneceCommonCode "MON" ;
   qudt:unitForQuantityKind quantitykind:Time ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q99476609> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -55849,8 +55937,10 @@ unit:MO_MeanGREGORIAN
 
 unit:MO_MeanJulian
   a qudt:Unit ;
+  dcterms:description "A unit of time equal to one twelfth of a Julian year of 365.25 days, that is 30.4375 days or 2 629 800 s." ;
   qudt:conversionMultiplier 2629800.0 ;
   qudt:conversionMultiplierSN 2.6298E6 ;
+  qudt:exactMatch unit:MO ;
   qudt:hasDimensionVector qkdv:A0E0L0I0M0H0T1D0 ;
   qudt:hasQuantityKind quantitykind:Time ;
   qudt:informativeReference "https://www.convertunits.com/info/Julian+month"^^xsd:anyURI ;
@@ -55870,7 +55960,6 @@ unit:MO_Synodic
   """ ;
   qudt:conversionMultiplier 2551442.976 ;
   qudt:conversionMultiplierSN 2.551442976E6 ;
-  qudt:exactMatch unit:MO ;
   qudt:hasDimensionVector qkdv:A0E0L0I0M0H0T1D0 ;
   qudt:hasQuantityKind quantitykind:Time ;
   qudt:informativeReference "http://www.thefreedictionary.com/Synodal+month"^^xsd:anyURI ;
@@ -55919,7 +56008,7 @@ unit:M_H2O
   qudt:iec61360Code "0112/2///62720#UAB362" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAB362"^^xsd:anyURI ;
   qudt:scalingOf unit:PA ;
-  qudt:symbol "mH₂0" ;
+  qudt:symbol "mH₂O" ;
   qudt:uneceCommonCode "N23" ;
   qudt:unitForQuantityKind quantitykind:ForcePerArea ;
   qudt:unitForQuantityKind quantitykind:VapourPressure ;
@@ -57300,9 +57389,11 @@ unit:MegaJ-PER-K
     qudt:hasUnit unit:MegaJ ;
   ] ;
   qudt:hasQuantityKind quantitykind:HeatCapacity ;
+  qudt:hasQuantityKind quantitykind:ThermalCapacitance ;
   qudt:symbol "MJ/K" ;
   qudt:ucumCode "MJ.K-1"^^qudt:UCUMcs ;
   qudt:unitForQuantityKind quantitykind:HeatCapacity ;
+  qudt:unitForQuantityKind quantitykind:ThermalCapacitance ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Megadżul na Kelwin"@pl ;
   rdfs:label "Megajoule na Kelvin"@cs ;
@@ -57825,6 +57916,7 @@ unit:MegaOHM
   qudt:conversionMultiplier 1000000.0 ;
   qudt:conversionMultiplierSN 1.0E6 ;
   qudt:hasDimensionVector qkdv:A0E-2L2I0M1H0T-3D0 ;
+  qudt:hasQuantityKind quantitykind:ElectricalResistance ;
   qudt:hasQuantityKind quantitykind:Resistance ;
   qudt:iec61360Code "0112/2///62720#UAA198" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA198"^^xsd:anyURI ;
@@ -57834,6 +57926,7 @@ unit:MegaOHM
   qudt:symbol "MΩ" ;
   qudt:ucumCode "MOhm"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "B75" ;
+  qudt:unitForQuantityKind quantitykind:ElectricalResistance ;
   qudt:unitForQuantityKind quantitykind:Resistance ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q25668613> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -59638,13 +59731,13 @@ unit:MicroGAL-PER-M
 
 unit:MicroGALILEO
   a qudt:Unit ;
-  dcterms:description "0.000001-fold of the unit of acceleration called gal according to the CGS system of units" ;
+  dcterms:description "0.000001-fold of the unit of acceleration called galileo according to the CGS system of units" ;
   qudt:conversionMultiplier 0.00000001 ;
   qudt:conversionMultiplierSN 1.0E-8 ;
   qudt:hasDimensionVector qkdv:A0E0L1I0M0H0T-2D0 ;
   qudt:hasQuantityKind quantitykind:Acceleration ;
   qudt:hasQuantityKind quantitykind:LinearAcceleration ;
-  qudt:plainTextDescription "0.000001-fold of the unit of acceleration called gal according to the CGS system of units" ;
+  qudt:plainTextDescription "0.000001-fold of the unit of acceleration called galileo according to the CGS system of units" ;
   qudt:prefix prefix:Micro ;
   qudt:scalingOf unit:GALILEO ;
   qudt:symbol "μGal" ;
@@ -62173,6 +62266,7 @@ unit:MicroOHM
   qudt:conversionMultiplier 0.000001 ;
   qudt:conversionMultiplierSN 1.0E-6 ;
   qudt:hasDimensionVector qkdv:A0E-2L2I0M1H0T-3D0 ;
+  qudt:hasQuantityKind quantitykind:ElectricalResistance ;
   qudt:hasQuantityKind quantitykind:Resistance ;
   qudt:iec61360Code "0112/2///62720#UAA055" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA055"^^xsd:anyURI ;
@@ -62182,6 +62276,7 @@ unit:MicroOHM
   qudt:symbol "μΩ" ;
   qudt:ucumCode "uOhm"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "B94" ;
+  qudt:unitForQuantityKind quantitykind:ElectricalResistance ;
   qudt:unitForQuantityKind quantitykind:Resistance ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q94487561> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -63171,15 +63266,16 @@ unit:MicroW-PER-M2
 unit:MilLength
   a qudt:DerivedUnit, qudt:Unit ;
   dcterms:description "\"Mil Length\" is a C.G.S System unit for  'Length' expressed as $mil$."^^qudt:LatexString ;
+  dcterms:isReplacedBy unit:MIL_Length ;
   qudt:conversionMultiplier 0.0000254 ;
   qudt:conversionMultiplierSN 2.54E-5 ;
+  qudt:deprecated true ;
+  qudt:deprecatedInVersion "3.5.5" ;
   qudt:hasDimensionVector qkdv:A0E0L1I0M0H0T0D0 ;
   qudt:hasQuantityKind quantitykind:Length ;
   qudt:scalingOf unit:M ;
   qudt:symbol "mil" ;
-  qudt:ucumCode "[mil_i]"^^qudt:UCUMcs ;
   qudt:unitForQuantityKind quantitykind:Length ;
-  qudt:wikidataMatch <http://www.wikidata.org/entity/Q100039658> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Mil Length"@en ;
   rdfs:label "Mil Length" .
@@ -64521,8 +64617,8 @@ unit:MilliGAL
 
 unit:MilliGAL-PER-MO
   a qudt:Unit ;
-  dcterms:description """A rate of change of one millionth part of a unit of gravitational acceleration equal to one centimetre
-    per second per second over a time duration of 30.4375 days or 2629800 seconds.
+  dcterms:description """A rate of change of gravitational acceleration of one milligal per month. A milligal is one thousandth of a gal,
+    and a gal is one centimetre per second per second. The month is 30.4375 days or 2629800 seconds.
   """@en ;
   dcterms:isReplacedBy unit:MilliGALILEO-PER-MO ;
   qudt:conversionMultiplier 0.000000000003919350772901616281311709002114104 ;
@@ -64539,7 +64635,7 @@ unit:MilliGAL-PER-MO
 
 unit:MilliGALILEO
   a qudt:Unit ;
-  dcterms:description "0.001-fold of the unit of acceleration called gal according to the CGS system of units" ;
+  dcterms:description "0.001-fold of the unit of acceleration called galileo according to the CGS system of units" ;
   qudt:conversionMultiplier 0.00001 ;
   qudt:conversionMultiplierSN 1.0E-5 ;
   qudt:hasDimensionVector qkdv:A0E0L1I0M0H0T-2D0 ;
@@ -64547,7 +64643,7 @@ unit:MilliGALILEO
   qudt:hasQuantityKind quantitykind:LinearAcceleration ;
   qudt:iec61360Code "0112/2///62720#UAB043" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAB043"^^xsd:anyURI ;
-  qudt:plainTextDescription "0.001-fold of the unit of acceleration called gal according to the CGS system of units" ;
+  qudt:plainTextDescription "0.001-fold of the unit of acceleration called galileo according to the CGS system of units" ;
   qudt:prefix prefix:Milli ;
   qudt:scalingOf unit:GALILEO ;
   qudt:symbol "mGal" ;
@@ -64562,12 +64658,12 @@ unit:MilliGALILEO
 
 unit:MilliGALILEO-PER-MO
   a qudt:Unit ;
-  dcterms:description """A rate of change of one millionth part of a unit of gravitational acceleration equal to one centimetre
-    per second per second over a time duration of 30.4375 days or 2629800 seconds.
+  dcterms:description """A rate of change of gravitational acceleration of one milligalileo per month. A milligalileo is one thousandth of a
+    galileo, and a galileo is one centimetre per second per second. The month is 30.4375 days or 2629800 seconds.
   """@en ;
   qudt:categorizedByQuantityKind quantitykind:Unknown ;
-  qudt:conversionMultiplier 0.000000000003919350772901616281311709002114104 ;
-  qudt:conversionMultiplierSN 3.919350772901616281311709002114104E-12 ;
+  qudt:conversionMultiplier 0.000000000003802570537683474028443227621872386 ;
+  qudt:conversionMultiplierSN 3.802570537683474028443227621872386E-12 ;
   qudt:hasDimensionVector qkdv:A0E0L1I0M0H0T-3D0 ;
   qudt:hasFactorUnit [
     a qudt:FactorUnit ;
@@ -67250,6 +67346,7 @@ unit:MilliIN
   qudt:applicableSystem sou:USCS ;
   qudt:conversionMultiplier 0.0000254 ;
   qudt:conversionMultiplierSN 2.54E-5 ;
+  qudt:exactMatch unit:MIL_Length ;
   qudt:hasDimensionVector qkdv:A0E0L1I0M0H0T0D0 ;
   qudt:hasQuantityKind quantitykind:Length ;
   qudt:iec61360Code "0112/2///62720#UAA841" ;
@@ -69536,7 +69633,7 @@ unit:MilliM_H2O
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA875"^^xsd:anyURI ;
   qudt:plainTextDescription "unit of pressure - 1 mmH2O is the static pressure exerted by a water column with a height of 1 mm" ;
   qudt:scalingOf unit:PA ;
-  qudt:symbol "mmH₂0" ;
+  qudt:symbol "mmH₂O" ;
   qudt:ucumCode "mm[H2O]"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "HP" ;
   qudt:unitForQuantityKind quantitykind:ForcePerArea ;
@@ -69779,6 +69876,7 @@ unit:MilliOHM
   qudt:conversionMultiplier 0.001 ;
   qudt:conversionMultiplierSN 1.0E-3 ;
   qudt:hasDimensionVector qkdv:A0E-2L2I0M1H0T-3D0 ;
+  qudt:hasQuantityKind quantitykind:ElectricalResistance ;
   qudt:hasQuantityKind quantitykind:Resistance ;
   qudt:iec61360Code "0112/2///62720#UAA741" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA741"^^xsd:anyURI ;
@@ -69788,6 +69886,7 @@ unit:MilliOHM
   qudt:symbol "mΩ" ;
   qudt:ucumCode "mOhm"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "E45" ;
+  qudt:unitForQuantityKind quantitykind:ElectricalResistance ;
   qudt:unitForQuantityKind quantitykind:Resistance ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q94487366> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -72956,6 +73055,7 @@ unit:N-SEC
     qudt:exponent 1 ;
     qudt:hasUnit unit:SEC ;
   ] ;
+  qudt:hasQuantityKind quantitykind:Impulse ;
   qudt:hasQuantityKind quantitykind:LinearMomentum ;
   qudt:hasQuantityKind quantitykind:Momentum ;
   qudt:iec61360Code "0112/2///62720#UAA251" ;
@@ -72964,6 +73064,7 @@ unit:N-SEC
   qudt:symbol "N·s" ;
   qudt:ucumCode "N.s"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "C57" ;
+  qudt:unitForQuantityKind quantitykind:Impulse ;
   qudt:unitForQuantityKind quantitykind:LinearMomentum ;
   qudt:unitForQuantityKind quantitykind:Momentum ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q3395194> ;
@@ -73287,6 +73388,7 @@ unit:NCM
   qudt:hasQuantityKind quantitykind:AmountOfSubstance ;
   qudt:informativeReference "https://www.wikidata.org/entity/Q350023"^^xsd:anyURI ;
   qudt:scalingOf unit:MOL ;
+  qudt:symbol "Nm³" ;
   qudt:unitForQuantityKind quantitykind:AmountOfSubstance ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Normal Cubic Meter"@en-US ;
@@ -75924,6 +76026,7 @@ unit:NanoOHM
   qudt:conversionMultiplierSN 1.0E-9 ;
   qudt:hasDimensionVector qkdv:A0E-2L2I0M1H0T-3D0 ;
   qudt:hasQuantityKind quantitykind:ElectricalResistance ;
+  qudt:hasQuantityKind quantitykind:Resistance ;
   qudt:iec61360Code "0112/2///62720#UAB359" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAB359"^^xsd:anyURI ;
   qudt:prefix prefix:Nano ;
@@ -75932,6 +76035,7 @@ unit:NanoOHM
   qudt:ucumCode "nOhm"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "P22" ;
   qudt:unitForQuantityKind quantitykind:ElectricalResistance ;
+  qudt:unitForQuantityKind quantitykind:Resistance ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q94480254> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Nanoohm"@cs ;
@@ -76672,6 +76776,7 @@ unit:OHM
     qudt:exponent 1 ;
     qudt:hasUnit unit:V ;
   ] ;
+  qudt:hasQuantityKind quantitykind:ElectricalResistance ;
   qudt:hasQuantityKind quantitykind:Impedance ;
   qudt:hasQuantityKind quantitykind:Reactance ;
   qudt:hasQuantityKind quantitykind:Resistance ;
@@ -76686,6 +76791,7 @@ unit:OHM
   qudt:ucumCode "Ohm"^^qudt:UCUMcs ;
   qudt:udunitsCode "Ω" ;
   qudt:uneceCommonCode "OHM" ;
+  qudt:unitForQuantityKind quantitykind:ElectricalResistance ;
   qudt:unitForQuantityKind quantitykind:Impedance ;
   qudt:unitForQuantityKind quantitykind:Reactance ;
   qudt:unitForQuantityKind quantitykind:Resistance ;
@@ -77145,12 +77251,14 @@ unit:OHM_Ab
   qudt:dbpediaMatch "http://dbpedia.org/resource/Abohm"^^xsd:anyURI ;
   qudt:derivedUnitOfSystem sou:CGS-EMU ;
   qudt:hasDimensionVector qkdv:A0E-2L2I0M1H0T-3D0 ;
+  qudt:hasQuantityKind quantitykind:ElectricalResistance ;
   qudt:hasQuantityKind quantitykind:Resistance ;
   qudt:informativeReference "https://en.wikipedia.org/wiki/Abohm?oldid=480725336"^^xsd:anyURI ;
   qudt:omUnit <http://www.ontology-of-units-of-measure.org/resource/om-2/abohm> ;
   qudt:scalingOf unit:OHM ;
   qudt:symbol "abΩ" ;
   qudt:ucumCode "nOhm"^^qudt:UCUMcs ;
+  qudt:unitForQuantityKind quantitykind:ElectricalResistance ;
   qudt:unitForQuantityKind quantitykind:Resistance ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q1091059> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -77189,12 +77297,14 @@ unit:OHM_Stat
   qudt:conversionMultiplierSN 8.98755179E11 ;
   qudt:derivedUnitOfSystem sou:CGS-ESU ;
   qudt:hasDimensionVector qkdv:A0E-2L2I0M1H0T-3D0 ;
+  qudt:hasQuantityKind quantitykind:ElectricalResistance ;
   qudt:hasQuantityKind quantitykind:Resistance ;
   qudt:informativeReference "http://whatis.techtarget.com/definition/statohm-stat-W"^^xsd:anyURI ;
   qudt:latexSymbol "$stat\\Omega$"^^qudt:LatexString ;
   qudt:omUnit <http://www.ontology-of-units-of-measure.org/resource/om-2/statohm> ;
   qudt:scalingOf unit:OHM ;
   qudt:symbol "statΩ" ;
+  qudt:unitForQuantityKind quantitykind:ElectricalResistance ;
   qudt:unitForQuantityKind quantitykind:Resistance ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q25303759> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -77230,6 +77340,7 @@ unit:OKTA
     8/8, sky is completely covered; 9: Sky obscured by fog and/or other meteorological phenomena; /: Cloud cover is indiscernible
     for reasons other than fog or other meteorological phenomena, or observation is not made.
   """ ;
+  qudt:symbol "okta" ;
   qudt:unitForQuantityKind quantitykind:AmountOfCloudCover ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Okta"@en ;
@@ -78571,7 +78682,7 @@ unit:OZ_F
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA926"^^xsd:anyURI ;
   qudt:scalingOf unit:N ;
   qudt:symbol "ozf" ;
-  qudt:ucumCode "[ozf_av]"^^qudt:UCUMcs ;
+  qudt:ucumCode "[lbf_av]/16"^^qudt:UCUMcs ;
   qudt:udunitsCode "ozf" ;
   qudt:uneceCommonCode "L40" ;
   qudt:unitForQuantityKind quantitykind:Force ;
@@ -78604,7 +78715,7 @@ unit:OZ_F-IN
   qudt:iec61360Code "0112/2///62720#UAA927" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA927"^^xsd:anyURI ;
   qudt:symbol "ozf·in" ;
-  qudt:ucumCode "[ozf_av].[in_i]"^^qudt:UCUMcs ;
+  qudt:ucumCode "[lbf_av]/16.[in_i]"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "L41" ;
   qudt:unitForQuantityKind quantitykind:MomentOfForce ;
   qudt:unitForQuantityKind quantitykind:Torque ;
@@ -78632,8 +78743,7 @@ unit:OZ_F-PER-IN3
   qudt:iec61360Code "0112/2///62720#UAA925" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA925"^^xsd:anyURI ;
   qudt:symbol "ozf/in³" ;
-  qudt:ucumCode "[ozf_av].[in_i]-3"^^qudt:UCUMcs ;
-  qudt:uneceCommonCode "L39" ;
+  qudt:ucumCode "[lbf_av]/16.[in_i]-3"^^qudt:UCUMcs ;
   qudt:unitForQuantityKind quantitykind:SpecificWeight ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Imperial Ounce Force per Cubic Inch"@en ;
@@ -79469,14 +79579,18 @@ unit:PA-PER-K
     qudt:exponent 1 ;
     qudt:hasUnit unit:PA ;
   ] ;
+  qudt:hasQuantityKind quantitykind:MixingLineSlope ;
   qudt:hasQuantityKind quantitykind:PressureCoefficient ;
+  qudt:hasQuantityKind quantitykind:SaturationVapourPressureSlope ;
   qudt:hasReciprocalUnit unit:K-PER-PA ;
   qudt:iec61360Code "0112/2///62720#UAA259" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA259"^^xsd:anyURI ;
   qudt:symbol "Pa/K" ;
   qudt:ucumCode "Pa.K-1"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "C64" ;
+  qudt:unitForQuantityKind quantitykind:MixingLineSlope ;
   qudt:unitForQuantityKind quantitykind:PressureCoefficient ;
+  qudt:unitForQuantityKind quantitykind:SaturationVapourPressureSlope ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q79398638> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Pascal na Kelvin"@cs ;
@@ -80436,14 +80550,18 @@ unit:PER-CentiM
     qudt:exponent -1 ;
     qudt:hasUnit unit:CentiM ;
   ] ;
+  qudt:hasQuantityKind quantitykind:AttenuationCoefficient ;
   qudt:hasQuantityKind quantitykind:InverseLength ;
+  qudt:hasQuantityKind quantitykind:MacroscopicCrossSection ;
   qudt:iec61360Code "0112/2///62720#UAA382" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA382"^^xsd:anyURI ;
   qudt:plainTextDescription "reciprocal of the 0.01-fold of the SI base unit metre" ;
   qudt:symbol "/cm" ;
   qudt:ucumCode "cm-1"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "E90" ;
+  qudt:unitForQuantityKind quantitykind:AttenuationCoefficient ;
   qudt:unitForQuantityKind quantitykind:InverseLength ;
+  qudt:unitForQuantityKind quantitykind:MacroscopicCrossSection ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q107226391> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Na Centimeter"@sl ;
@@ -81046,7 +81164,10 @@ unit:PER-K
   qudt:hasQuantityKind quantitykind:ApparentThermalInertia ;
   qudt:hasQuantityKind quantitykind:ExpansionRatio ;
   qudt:hasQuantityKind quantitykind:InverseTemperature ;
+  qudt:hasQuantityKind quantitykind:LinearExpansionCoefficient ;
   qudt:hasQuantityKind quantitykind:RelativePressureCoefficient ;
+  qudt:hasQuantityKind quantitykind:ThermalCoefficientOfLinearExpansion ;
+  qudt:hasQuantityKind quantitykind:ThermalExpansionCoefficient ;
   qudt:iec61360Code "0112/2///62720#UAA193" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA193"^^xsd:anyURI ;
   qudt:symbol "/K" ;
@@ -81055,7 +81176,10 @@ unit:PER-K
   qudt:unitForQuantityKind quantitykind:ApparentThermalInertia ;
   qudt:unitForQuantityKind quantitykind:ExpansionRatio ;
   qudt:unitForQuantityKind quantitykind:InverseTemperature ;
+  qudt:unitForQuantityKind quantitykind:LinearExpansionCoefficient ;
   qudt:unitForQuantityKind quantitykind:RelativePressureCoefficient ;
+  qudt:unitForQuantityKind quantitykind:ThermalCoefficientOfLinearExpansion ;
+  qudt:unitForQuantityKind quantitykind:ThermalExpansionCoefficient ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q107028673> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Aνά Κέλβιν"@el ;
@@ -81370,8 +81494,10 @@ unit:PER-M
   qudt:hasQuantityKind quantitykind:FundamentalReciprocalLatticeVector ;
   qudt:hasQuantityKind quantitykind:InverseLength ;
   qudt:hasQuantityKind quantitykind:LinearIonization ;
+  qudt:hasQuantityKind quantitykind:MacroscopicCrossSection ;
   qudt:hasQuantityKind quantitykind:PhaseCoefficient ;
   qudt:hasQuantityKind quantitykind:PropagationCoefficient ;
+  qudt:hasQuantityKind quantitykind:Repetency ;
   qudt:hasQuantityKind quantitykind:Wavenumber ;
   qudt:iec61360Code "0112/2///62720#UAA738" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA738"^^xsd:anyURI ;
@@ -81383,8 +81509,10 @@ unit:PER-M
   qudt:unitForQuantityKind quantitykind:FundamentalReciprocalLatticeVector ;
   qudt:unitForQuantityKind quantitykind:InverseLength ;
   qudt:unitForQuantityKind quantitykind:LinearIonization ;
+  qudt:unitForQuantityKind quantitykind:MacroscopicCrossSection ;
   qudt:unitForQuantityKind quantitykind:PhaseCoefficient ;
   qudt:unitForQuantityKind quantitykind:PropagationCoefficient ;
+  qudt:unitForQuantityKind quantitykind:Repetency ;
   qudt:unitForQuantityKind quantitykind:Wavenumber ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q11547251> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -81888,8 +82016,8 @@ unit:PER-MO
   qudt:applicableSystem sou:IMPERIAL ;
   qudt:applicableSystem sou:SI ;
   qudt:applicableSystem sou:USCS ;
-  qudt:conversionMultiplier 0.0000003919350772901616281311709002114104 ;
-  qudt:conversionMultiplierSN 3.919350772901616281311709002114104E-7 ;
+  qudt:conversionMultiplier 0.0000003802570537683474028443227621872386 ;
+  qudt:conversionMultiplierSN 3.802570537683474028443227621872386E-7 ;
   qudt:hasDimensionVector qkdv:A0E0L0I0M0H0T-1D0 ;
   qudt:hasFactorUnit [
     a qudt:FactorUnit ;
@@ -82363,6 +82491,8 @@ unit:PER-PA
   ] ;
   qudt:hasQuantityKind quantitykind:Compressibility ;
   qudt:hasQuantityKind quantitykind:InversePressure ;
+  qudt:hasQuantityKind quantitykind:IsothermalCompressibility ;
+  qudt:hasQuantityKind quantitykind:StressOpticCoefficient ;
   qudt:iec61360Code "0112/2///62720#UAA269" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA269"^^xsd:anyURI ;
   qudt:informativeReference "https://en.wikipedia.org/wiki/Pascal?oldid=492989202"^^xsd:anyURI ;
@@ -82372,6 +82502,8 @@ unit:PER-PA
   qudt:uneceCommonCode "C96" ;
   qudt:unitForQuantityKind quantitykind:Compressibility ;
   qudt:unitForQuantityKind quantitykind:InversePressure ;
+  qudt:unitForQuantityKind quantitykind:IsothermalCompressibility ;
+  qudt:unitForQuantityKind quantitykind:StressOpticCoefficient ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q79104611> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Aνά Πασκάλ"@el ;
@@ -82398,7 +82530,6 @@ unit:PER-PA-SEC
   qudt:applicableSystem sou:CGS-EMU ;
   qudt:applicableSystem sou:CGS-GAUSS ;
   qudt:applicableSystem sou:SI ;
-  qudt:categorizedByQuantityKind quantitykind:Unknown ;
   qudt:conversionMultiplier 1.0 ;
   qudt:conversionMultiplierSN 1.0E0 ;
   qudt:hasDimensionVector qkdv:A0E0L1I0M-1H0T1D0 ;
@@ -82412,10 +82543,11 @@ unit:PER-PA-SEC
     qudt:exponent -1 ;
     qudt:hasUnit unit:SEC ;
   ] ;
-  qudt:hasQuantityKind quantitykind:Unknown ;
+  qudt:hasQuantityKind quantitykind:Fluidity ;
   qudt:hasReciprocalUnit unit:PA-SEC ;
   qudt:symbol "/(Pa·s)" ;
   qudt:ucumCode "Pa-1.s-1"^^qudt:UCUMcs ;
+  qudt:unitForQuantityKind quantitykind:Fluidity ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q100293463> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Aνά Πασκάλ Δευτερόλεπτο"@el ;
@@ -83363,6 +83495,7 @@ unit:PERCENT
   qudt:conversionMultiplierSN 1.0E-2 ;
   qudt:dbpediaMatch "http://dbpedia.org/resource/Percentage"^^xsd:anyURI ;
   qudt:hasDimensionVector qkdv:A0E0L0I0M0H0T0D1 ;
+  qudt:hasQuantityKind quantitykind:Absorptance ;
   qudt:hasQuantityKind quantitykind:AmountOfSubstanceFraction ;
   qudt:hasQuantityKind quantitykind:BioconcentrationFactor ;
   qudt:hasQuantityKind quantitykind:CoefficientOfPerformance ;
@@ -83413,6 +83546,7 @@ unit:PERCENT
   qudt:ucumCode "%"^^qudt:UCUMcs ;
   qudt:udunitsCode "%" ;
   qudt:uneceCommonCode "P1" ;
+  qudt:unitForQuantityKind quantitykind:Absorptance ;
   qudt:unitForQuantityKind quantitykind:AmountOfSubstanceFraction ;
   qudt:unitForQuantityKind quantitykind:BioconcentrationFactor ;
   qudt:unitForQuantityKind quantitykind:CoefficientOfPerformance ;
@@ -84595,8 +84729,8 @@ unit:PERCENT-PER-M
 unit:PERCENT-PER-MO
   a qudt:Unit ;
   dcterms:description "hundredths relating to the unit month" ;
-  qudt:conversionMultiplier 0.000000003919350772901616281311709002114104 ;
-  qudt:conversionMultiplierSN 3.919350772901616281311709002114104E-9 ;
+  qudt:conversionMultiplier 0.000000003802570537683474028443227621872386 ;
+  qudt:conversionMultiplierSN 3.802570537683474028443227621872386E-9 ;
   qudt:hasDimensionVector qkdv:A0E0L0I0M0H0T-1D0 ;
   qudt:hasFactorUnit [
     a qudt:FactorUnit ;
@@ -85437,7 +85571,7 @@ unit:PERM_Metric
   qudt:informativeReference "https://en.wikipedia.org/wiki/Perm_(unit)"^^xsd:anyURI ;
   qudt:latexDefinition "\\frac{ng}{s \\cdot m^2 \\cdot Pa}"^^qudt:LatexString ;
   qudt:scalingOf unit:SEC-PER-M ;
-  qudt:symbol "perm{Metric}" ;
+  qudt:symbol "perm{metric}" ;
   qudt:unitForQuantityKind quantitykind:VapourPermeance ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Metric Perm"@en ;
@@ -86054,6 +86188,7 @@ unit:PIXEL_COUNT
   qudt:plainTextDescription """Pixel Count is a unit of measure for the number of pixels, sometimes used as a measure of
     resolution.
   """ ;
+  qudt:symbol "px" ;
   qudt:unitForQuantityKind quantitykind:Count ;
   qudt:unitForQuantityKind quantitykind:PictureElement ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -89487,7 +89622,7 @@ unit:PlanckEnergy
   qudt:informativeReference "https://en.wikipedia.org/wiki/Planck_energy?oldid=493639955"^^xsd:anyURI ;
   qudt:latexDefinition "$E_\\rho = \\sqrt{\\frac{ \\hbar c^5}{G}} \\approx 1.936 \\times 10^9 J \\approx 1.22 \\times 10^{28} eV \\approx 0.5433 MWh$, where  $c$ is the speed of light in a vacuum, $\\hbar$ is the reduced Planck's constant, and $G$ is the gravitational constant."^^qudt:LatexString ;
   qudt:scalingOf unit:J ;
-  qudt:symbol "Eᵨ" ;
+  qudt:symbol "Eₚ" ;
   qudt:unitForQuantityKind quantitykind:Energy ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q913365> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -90761,14 +90896,14 @@ unit:RAYL_MKS
   qudt:hasQuantityKind quantitykind:SurgeImpedanceOfTheMedium ;
   qudt:informativeReference "https://en.wikipedia.org/wiki/Rayl"^^xsd:anyURI ;
   qudt:scalingOf unit:KiloGM-PER-M2-SEC ;
-  qudt:symbol "rayl_MKS" ;
+  qudt:symbol "rayl{MKS}" ;
   qudt:unitForQuantityKind quantitykind:MechanicalSurfaceImpedance ;
   qudt:unitForQuantityKind quantitykind:SpecificAcousticImpedance ;
   qudt:unitForQuantityKind quantitykind:SurgeImpedanceOfTheMedium ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q359151> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
-  rdfs:label "Rayl_MKS"@en ;
-  rdfs:label "Rayl_MKS" ;
+  rdfs:label "Rayl (MKS)"@en ;
+  rdfs:label "Rayl (MKS)" ;
   rdfs:seeAlso unit:RAYL .
 
 unit:REM
@@ -92759,7 +92894,7 @@ unit:SUSCEPTIBILITY_ELEC
 unit:SUSCEPTIBILITY_MAG
   a qudt:DerivedUnit, qudt:Unit ;
   dcterms:description """Magnetic susceptibility is a dimensionless proportionality constant that indicates the degree of
-    magnetization of a material in response to an applied magnetic field. Here M = chi * H. Where M is the magnetization of the
+    magnetization of a material in response to an applied magnetic field. Here M = chi * H, where M is the magnetization of the
     material (the magnetic dipole moment per unit volume), measured in amperes per meter, and H is the magnetic field strength,
     also measured in amperes per meter. Chi is therefore a dimensionless quantity.
   """ ;
@@ -92774,15 +92909,15 @@ unit:SUSCEPTIBILITY_MAG
   qudt:conversionMultiplier 1.0 ;
   qudt:conversionMultiplierSN 1.0E0 ;
   qudt:hasDimensionVector qkdv:A0E0L0I0M0H0T0D1 ;
-  qudt:hasQuantityKind quantitykind:MagneticSusceptability ;
+  qudt:hasQuantityKind quantitykind:MagneticSusceptibility ;
   qudt:latexDefinition "\\chi_\\text{v} = \\frac{\\mathbf{M}}{\\mathbf{H}}"^^qudt:LatexString ;
   qudt:plainTextDescription """Magnetic susceptibility is a dimensionless proportionality constant that indicates the degree of
-    magnetization of a material in response to an applied magnetic field. Here M = chi * H. Where M is the magnetization of the
+    magnetization of a material in response to an applied magnetic field. Here M = chi * H, where M is the magnetization of the
     material (the magnetic dipole moment per unit volume), measured in amperes per meter, and H is the magnetic field strength,
     also measured in amperes per meter. Chi is therefore a dimensionless quantity.
   """ ;
   qudt:symbol "χ" ;
-  qudt:unitForQuantityKind quantitykind:MagneticSusceptability ;
+  qudt:unitForQuantityKind quantitykind:MagneticSusceptibility ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Magnetic Susceptibility Unit"@en ;
   rdfs:label "Magnetic Susceptibility Unit" .
@@ -94087,8 +94222,8 @@ unit:TONNE-PER-MIN-K
 unit:TONNE-PER-MO
   a qudt:Unit ;
   dcterms:description "unit tonne divided by the unit month" ;
-  qudt:conversionMultiplier 0.0003919350772901616281311709002114104 ;
-  qudt:conversionMultiplierSN 3.919350772901616281311709002114104E-4 ;
+  qudt:conversionMultiplier 0.0003802570537683474028443227621872386 ;
+  qudt:conversionMultiplierSN 3.802570537683474028443227621872386E-4 ;
   qudt:hasDimensionVector qkdv:A0E0L0I0M1H0T-1D0 ;
   qudt:hasFactorUnit [
     a qudt:FactorUnit ;
@@ -94332,13 +94467,13 @@ unit:TON_F_US
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAB021"^^xsd:anyURI ;
   qudt:plainTextDescription "unit of the force according to the American system of units" ;
   qudt:scalingOf unit:N ;
-  qudt:symbol "tonf{us}" ;
+  qudt:symbol "tonf{US}" ;
   qudt:ucumCode "[stonf_av]"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "L94" ;
   qudt:unitForQuantityKind quantitykind:Force ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
-  rdfs:label "Ton Force (us Short)"@en ;
-  rdfs:label "Ton Force (us Short)" .
+  rdfs:label "Ton Force (US Short)"@en ;
+  rdfs:label "Ton Force (US Short)" .
 
 unit:TON_LONG
   a qudt:Unit ;
@@ -96086,6 +96221,7 @@ unit:TeraOHM
   qudt:conversionMultiplier 1000000000000.0 ;
   qudt:conversionMultiplierSN 1.0E12 ;
   qudt:hasDimensionVector qkdv:A0E-2L2I0M1H0T-3D0 ;
+  qudt:hasQuantityKind quantitykind:ElectricalResistance ;
   qudt:hasQuantityKind quantitykind:Resistance ;
   qudt:iec61360Code "0112/2///62720#UAA286" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA286"^^xsd:anyURI ;
@@ -96095,6 +96231,7 @@ unit:TeraOHM
   qudt:symbol "TΩ" ;
   qudt:ucumCode "TOhm"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "H44" ;
+  qudt:unitForQuantityKind quantitykind:ElectricalResistance ;
   qudt:unitForQuantityKind quantitykind:Resistance ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q94480131> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -96404,6 +96541,7 @@ unit:UNITLESS
   qudt:conversionMultiplierSN 1.0E0 ;
   qudt:hasDimensionVector qkdv:A0E0L0I0M0H0T0D1 ;
   qudt:hasQuantityKind quantitykind:AbsoluteActivity ;
+  qudt:hasQuantityKind quantitykind:Absorbance ;
   qudt:hasQuantityKind quantitykind:Absorptance ;
   qudt:hasQuantityKind quantitykind:ActivityCoefficient ;
   qudt:hasQuantityKind quantitykind:AmountOfSubstanceFraction ;
@@ -96469,7 +96607,7 @@ unit:UNITLESS
   qudt:hasQuantityKind quantitykind:LuminousFluxRatio ;
   qudt:hasQuantityKind quantitykind:MadelungConstant ;
   qudt:hasQuantityKind quantitykind:MagneticQuantumNumber ;
-  qudt:hasQuantityKind quantitykind:MagneticSusceptability ;
+  qudt:hasQuantityKind quantitykind:MagneticSusceptibility ;
   qudt:hasQuantityKind quantitykind:MassFraction ;
   qudt:hasQuantityKind quantitykind:MassFractionOfDryMatter ;
   qudt:hasQuantityKind quantitykind:MassFractionOfWater ;
@@ -96537,13 +96675,13 @@ unit:UNITLESS
   qudt:hasQuantityKind quantitykind:TotalAngularMomentumQuantumNumber ;
   qudt:hasQuantityKind quantitykind:TotalIonization ;
   qudt:hasQuantityKind quantitykind:Transmittance ;
-  qudt:hasQuantityKind quantitykind:TransmittanceDensity ;
   qudt:hasQuantityKind quantitykind:VoltageRatio ;
   qudt:hasQuantityKind quantitykind:VolumeFlowRatio ;
   qudt:hasQuantityKind quantitykind:VolumeStrain ;
   qudt:symbol "1" ;
   qudt:uneceCommonCode "C62" ;
   qudt:unitForQuantityKind quantitykind:AbsoluteActivity ;
+  qudt:unitForQuantityKind quantitykind:Absorbance ;
   qudt:unitForQuantityKind quantitykind:Absorptance ;
   qudt:unitForQuantityKind quantitykind:ActivityCoefficient ;
   qudt:unitForQuantityKind quantitykind:AmountOfSubstanceFraction ;
@@ -96609,7 +96747,7 @@ unit:UNITLESS
   qudt:unitForQuantityKind quantitykind:LuminousFluxRatio ;
   qudt:unitForQuantityKind quantitykind:MadelungConstant ;
   qudt:unitForQuantityKind quantitykind:MagneticQuantumNumber ;
-  qudt:unitForQuantityKind quantitykind:MagneticSusceptability ;
+  qudt:unitForQuantityKind quantitykind:MagneticSusceptibility ;
   qudt:unitForQuantityKind quantitykind:MassFraction ;
   qudt:unitForQuantityKind quantitykind:MassFractionOfDryMatter ;
   qudt:unitForQuantityKind quantitykind:MassFractionOfWater ;
@@ -96677,7 +96815,6 @@ unit:UNITLESS
   qudt:unitForQuantityKind quantitykind:TotalAngularMomentumQuantumNumber ;
   qudt:unitForQuantityKind quantitykind:TotalIonization ;
   qudt:unitForQuantityKind quantitykind:Transmittance ;
-  qudt:unitForQuantityKind quantitykind:TransmittanceDensity ;
   qudt:unitForQuantityKind quantitykind:VoltageRatio ;
   qudt:unitForQuantityKind quantitykind:VolumeFlowRatio ;
   qudt:unitForQuantityKind quantitykind:VolumeStrain ;
@@ -97736,6 +97873,7 @@ unit:VA-PER-K
 unit:VAR
   a qudt:Unit ;
   dcterms:description "unit for reactive power" ;
+  qudt:applicableSystem sou:SI ;
   qudt:conversionMultiplier 1.0 ;
   qudt:conversionMultiplierSN 1.0E0 ;
   qudt:hasDimensionVector qkdv:A0E0L2I0M1H0T-3D0 ;
@@ -98040,6 +98178,7 @@ unit:W
     qudt:hasUnit unit:J ;
   ] ;
   qudt:hasQuantityKind quantitykind:ElectricPower ;
+  qudt:hasQuantityKind quantitykind:HeatFlowRate ;
   qudt:hasQuantityKind quantitykind:Power ;
   qudt:iec61360Code "0112/2///62720#UAA306" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAA306"^^xsd:anyURI ;
@@ -98052,6 +98191,7 @@ unit:W
   qudt:udunitsCode "W" ;
   qudt:uneceCommonCode "WTT" ;
   qudt:unitForQuantityKind quantitykind:ElectricPower ;
+  qudt:unitForQuantityKind quantitykind:HeatFlowRate ;
   qudt:unitForQuantityKind quantitykind:Power ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q25236> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
@@ -98857,8 +98997,10 @@ unit:W-PER-M2
     qudt:exponent 1 ;
     qudt:hasUnit unit:W ;
   ] ;
+  qudt:hasQuantityKind quantitykind:Irradiance ;
   qudt:hasQuantityKind quantitykind:PowerPerArea ;
   qudt:hasQuantityKind quantitykind:PoyntingVector ;
+  qudt:hasQuantityKind quantitykind:Radiosity ;
   qudt:hasReciprocalUnit unit:M2-PER-W ;
   qudt:iec61360Code "0112/2///62720#UAA310" ;
   qudt:informativeReference "http://www.efunda.com/glossary/units/units--energy_flux--watt_per_square_meter.cfm"^^xsd:anyURI ;
@@ -98866,8 +99008,10 @@ unit:W-PER-M2
   qudt:symbol "W/m²" ;
   qudt:ucumCode "W.m-2"^^qudt:UCUMcs ;
   qudt:uneceCommonCode "D54" ;
+  qudt:unitForQuantityKind quantitykind:Irradiance ;
   qudt:unitForQuantityKind quantitykind:PowerPerArea ;
   qudt:unitForQuantityKind quantitykind:PoyntingVector ;
+  qudt:unitForQuantityKind quantitykind:Radiosity ;
   qudt:wikidataMatch <http://www.wikidata.org/entity/Q3566737> ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Vatio por Metro Cuadrado"@es ;
@@ -98998,7 +99142,6 @@ unit:W-PER-M2-M
   qudt:applicableSystem sou:CGS-EMU ;
   qudt:applicableSystem sou:CGS-GAUSS ;
   qudt:applicableSystem sou:SI ;
-  qudt:categorizedByQuantityKind quantitykind:Unknown ;
   qudt:conversionMultiplier 1.0 ;
   qudt:conversionMultiplierSN 1.0E0 ;
   qudt:hasDimensionVector qkdv:A0E0L-1I0M1H0T-3D0 ;
@@ -99017,9 +99160,12 @@ unit:W-PER-M2-M
     qudt:exponent 1 ;
     qudt:hasUnit unit:W ;
   ] ;
-  qudt:hasQuantityKind quantitykind:Unknown ;
+  qudt:hasQuantityKind quantitykind:SpectralEmittance ;
+  qudt:hasQuantityKind quantitykind:SpectralIrradiance ;
   qudt:symbol "W/(m²·m)" ;
   qudt:ucumCode "W.m-2.m-1"^^qudt:UCUMcs ;
+  qudt:unitForQuantityKind quantitykind:SpectralEmittance ;
+  qudt:unitForQuantityKind quantitykind:SpectralIrradiance ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Vatio por Metro Cuadrado Metro"@es ;
   rdfs:label "Wat na Metr Kwadratowy Metr"@pl ;
@@ -99046,7 +99192,6 @@ unit:W-PER-M2-M-SR
   qudt:applicableSystem sou:CGS-EMU ;
   qudt:applicableSystem sou:CGS-GAUSS ;
   qudt:applicableSystem sou:SI ;
-  qudt:categorizedByQuantityKind quantitykind:Unknown ;
   qudt:conversionMultiplier 1.0 ;
   qudt:conversionMultiplierSN 1.0E0 ;
   qudt:hasDimensionVector qkdv:A0E0L-1I0M1H0T-3D0 ;
@@ -99070,9 +99215,10 @@ unit:W-PER-M2-M-SR
     qudt:exponent 1 ;
     qudt:hasUnit unit:W ;
   ] ;
-  qudt:hasQuantityKind quantitykind:Unknown ;
+  qudt:hasQuantityKind quantitykind:SpectralRadiance ;
   qudt:symbol "W/(m²·m·sr)" ;
   qudt:ucumCode "W.m-2.m-1.sr-1"^^qudt:UCUMcs ;
+  qudt:unitForQuantityKind quantitykind:SpectralRadiance ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Vatio por Metro Cuadrado Metro Estereorradián"@es ;
   rdfs:label "Wat na Metr Kwadratowy Metr Steradian"@pl ;
@@ -100624,7 +100770,7 @@ unit:ZOLL
   qudt:iec61360Code "0112/2///62720#UAB837" ;
   qudt:informativeReference "https://cdd.iec.ch/cdd/iec62720/iec62720.nsf/Units/0112-2---62720%23UAB837"^^xsd:anyURI ;
   qudt:scalingOf unit:M ;
-  qudt:symbol "“" ;
+  qudt:symbol "″" ;
   qudt:unitForQuantityKind quantitykind:Length ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
   rdfs:label "Inch"@en ;
@@ -100727,7 +100873,7 @@ vaem:GMD_QUDT-UNITS-ALL
   dcterms:contributor "Steve Ray" ;
   dcterms:created "2019-07-30"^^xsd:date ;
   dcterms:creator "Steve Ray" ;
-  dcterms:modified "2026-11-23T17:13:35Z"^^xsd:dateTime ;
+  dcterms:modified "2026-12-14T19:11:00Z"^^xsd:dateTime ;
   dcterms:rights """
   This product includes all or a portion of the UCUM table, UCUM codes, and UCUM definitions
    or is derived from it, subject to a license from Regenstrief Institute, Inc. and The UCUM Organization.
@@ -100743,21 +100889,21 @@ vaem:GMD_QUDT-UNITS-ALL
   dcterms:subject "Units-All" ;
   dcterms:title "QUDT Units Version 3.5 Vocabulary" ;
   rdfs:isDefinedBy <http://qudt.org/vocab/unit> ;
-  rdfs:label "QUDT Unit of Measure Vocabulary Metadata Version 3.5.4" ;
+  rdfs:label "QUDT Unit of Measure Vocabulary Metadata Version 3.5.5" ;
   vaem:description "Standard units of measure for all units." ;
   vaem:graphName "qudt" ;
-  vaem:graphTitle "QUDT Units Version 3.5.4" ;
+  vaem:graphTitle "QUDT Units Version 3.5.5" ;
   vaem:hasGraphRole vaem:VocabularyGraph ;
   vaem:hasOwner vaem:QUDT.org ;
   vaem:hasSteward vaem:QUDT.org ;
   vaem:intent "To provide a vocabulary of all units." ;
   vaem:isMetadataFor <http://qudt.org/vocab/unit> ;
-  vaem:latestPublishedVersion "https://qudt.org/doc/2026/11/DOC_VOCAB-UNITS-ALL.html"^^xsd:anyURI ;
+  vaem:latestPublishedVersion "https://qudt.org/doc/2026/12/DOC_VOCAB-UNITS-ALL.html"^^xsd:anyURI ;
   vaem:logo "https://qudt.org/linkedmodels.org/assets/lib/lm/images/logos/qudt_logo-300x110.png"^^xsd:anyURI ;
   vaem:namespace "http://qudt.org/vocab/unit/"^^xsd:anyURI ;
   vaem:namespacePrefix "unit" ;
   vaem:owner "QUDT.org" ;
-  vaem:previousPublishedVersion "https://qudt.org/doc/2026/10/DOC_VOCAB-UNITS-ALL.html"^^xsd:anyURI ;
+  vaem:previousPublishedVersion "https://qudt.org/doc/2026/11/DOC_VOCAB-UNITS-ALL.html"^^xsd:anyURI ;
   vaem:turtleFileURL "http://qudt.org/vocab/unit"^^xsd:anyURI ;
   vaem:usesNonImportedResource dcterms:abstract ;
   vaem:usesNonImportedResource dcterms:created ;
